@@ -1,0 +1,7 @@
+streamlit>=1.40
+pillow>=10.0
+reportlab>=4.0
+pyarrow<25
+
+# ⚠️ pyarrow preso abaixo de 25: o 26.0.0 tem segfault conhecido
+# (apache/arrow#50471) — derrubou o app em 19/10/2026. Não soltar sem testar.

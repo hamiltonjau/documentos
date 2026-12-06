@@ -1,0 +1,6 @@
+# Pacotes do sistema que o Streamlit Cloud instala (Parte 5).
+# O Tesseract é o leitor de texto das fotos; `por` é o idioma português.
+tesseract-ocr
+tesseract-ocr-por
+# rclone: é ele que fala com o Google Drive (Parte 4). Já vem no Debian/Ubuntu.
+rclone
